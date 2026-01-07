@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi there, I'm Van Hau 👋
 
-<!--
-**VanHauBbi/VanHauBbi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Software Engineering Student at **HUFLIT** (Ho Chi Minh City University of Foreign Languages - Information Technology).
+I am passionate about **.NET Core**, **Web Development** and looking for an internship opportunity as a **Fullstack Developer**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** C#, Java, JavaScript, HTML/CSS.
+- **Frameworks:** ASP.NET Core, Entity Framework, Bootstrap.
+- **Databases:** SQL Server.
+- **Tools:** Visual Studio, Git/GitHub, Postman.
+
+### 🌱 I’m currently learning
+- Advanced ASP.NET Core Architecture.
+- ReactJS for Frontend.
+
+### 📫 Connect with me
+- **Email:** haunguyenen48@gmail.com
+- **Phone:** 0865 954 924
+- **LinkedIn:** [Nguyen Van Hau](link_linkedin_cua_ban_o_day)
+
+---
+⭐️ *Thanks for visiting my profile!*
