@@ -18,7 +18,7 @@ I am passionate about **.NET Core**, **Web Development** and looking for an inte
 ### 📫 Connect with me
 - **Email:** haunguyenen48@gmail.com
 - **Phone:** 0865 954 924
-- **LinkedIn:** [Nguyen Van Hau](link_linkedin_cua_ban_o_day)
+- **LinkedIn:** https://www.linkedin.com/in/h%E1%BA%ADu-nguy%E1%BB%85n-7794983a3?trk=contact-info
 
 ---
 ⭐️ *Thanks for visiting my profile!*
